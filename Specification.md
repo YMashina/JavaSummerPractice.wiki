@@ -30,7 +30,7 @@ Amazingly simple explanation of the algorithm on [youtube](https://www.youtube.c
 ![step 4](https://pp.userapi.com/c857532/v857532515/b480/dGfELRRK85I.jpg)
 
 Date | Task | Status | Updates
----- | ----| ---
+---- | ----| --- | ----
 03.07.2019 | Sketching GUI & Algorithm | Done |
 05.07.2019 | Designed algorithm is capable of performing its basic functions. Simple interface is created and attached to it. That's the project prototype.| Done | 
 08.07.2019 | Bug fixes & adding features. | To do | 
