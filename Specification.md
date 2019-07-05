@@ -29,13 +29,13 @@ Amazingly simple explanation of the algorithm on [youtube](https://www.youtube.c
 
 ![step 4](https://pp.userapi.com/c857532/v857532515/b480/dGfELRRK85I.jpg)
 
-| Date | Task |Status|
-|------|------|------|
-|03.07.2019 | Согласование набросков GUI и алгоритма. | Done |
-|05.07.2019 | Разработанный алгоритм способен выполнять свои базовые функции, к нему создан и привязан базовый интерфейс. Это прототип проекта. | Done |       
-|08.07.2019 | Исправление неполадок и добавление новых возможностей для пользователя. | To do |   
-|10.07.2019 | Вторая версия проекта проходит проверку. | To do |    
-|12.07.2019 | Финальная версия проекта проходит проверку. | To do |
+Date | Task | Status
+----— | —-----| —---
+03.07.2019 | Sketching GUI & Algorithm | Done
+05.07.2019 | Designed algorithm is capable of performing its basic functions. Simple interface is created and attached to it. That's the project prototype.| Done
+08.07.2019 | Bug fixes & adding features. | To do
+10.07.2019 | Second stable build | To do
+12.07.2019 | Final stable version of the project | To do
 
 ### Development progress
 
