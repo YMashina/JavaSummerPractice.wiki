@@ -45,7 +45,8 @@ Date | Task | Status | Updates
     - [x] Steps forward
     - [x] Steps backwards
     - [ ] Animation
-- [ ] Make it work on Linux
+- [ ] Add more features
+- [x] Make it work on Linux
 - [ ] Tests
 
 ### Developers
