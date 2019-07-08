@@ -53,7 +53,6 @@ Date | Task | Status | Updates
 - [x] Visualise algorithm
     - [x] Steps forward
     - [x] Steps backwards
-    - [ ] Animation
 - [ ] Add more features
 - [x] Make it work on Linux
 - [ ] Tests
