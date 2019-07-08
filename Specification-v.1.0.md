@@ -32,6 +32,14 @@ Amazingly simple explanation of the algorithm on [youtube](https://www.youtube.c
 ### Main menu
 ![](https://media.giphy.com/media/cIny9hINC4jgRnF3mz/giphy.gif)
 
+Date | Task | Status | Updates
+---- | ----| --- | ----
+03.07.2019 | Sketching GUI & Algorithm | Done | Came up with GUI & algo implementation decisions
+05.07.2019 | Designed algorithm is capable of performing its basic functions. Simple interface is created and attached to it. That's the prototype of the project.| Done | United basic GUI and algo implementation
+08.07.2019 | First stable build | Coming soon | Coming soon
+10.07.2019 | Second stable build | Coming soon | Coming soon
+12.07.2019 | Final stable version of the project | Coming soon | Coming soon
+
 ### Development progress
 
 - [x] Design GUI
