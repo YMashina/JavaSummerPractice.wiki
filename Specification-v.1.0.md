@@ -40,6 +40,12 @@ Date | Task | Status | Updates
 10.07.2019 | Second stable build | Coming soon | Coming soon
 12.07.2019 | Final stable version of the project | Coming soon | Coming soon
 
+### What's new in this version?
+
+* Interface theme updated
+* New features of Main Menu
+* More visualization options!
+
 ### Development progress
 
 - [x] Design GUI
