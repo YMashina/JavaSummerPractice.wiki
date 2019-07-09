@@ -26,7 +26,7 @@ Amazingly simple explanation of the algorithm on [youtube](https://www.youtube.c
 
 ![step 3](https://pp.userapi.com/c852132/v852132898/16a436/X1jPaVYJTqY.jpg)
 
-![We bet you were not prepared for THIS](https://psv4.userapi.com/c848332/u69767709/docs/d4/8f5ad4392744/ezgif_com-gif-maker.gif?extra=A0v9xSjNhVaX2ZgHwxsqCSjyBIKY3Fd9hzN8kvRAkBCzch5tIRfSkyy--0_ydmRs3EAiwjUHbva528OzviqiSVKx-4tUPQd1EqBOqJhgiihj3-kWemHPuOAcQY1F0Gwj5Suv8cp2s_2hcbSjbP_oQ_Y)
+![We bet you were not prepared for THIS](https://vk.com/doc69767709_510043591?hash=9dba2a039389410ddf&dl=a15b45c61b92c7666f&wnd=1&module=im)
 
 > Step 4: Start algorithm process
 
