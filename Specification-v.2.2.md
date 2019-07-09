@@ -30,7 +30,7 @@ Amazingly simple explanation of the algorithm on [youtube](https://www.youtube.c
 ![step 4](https://pp.userapi.com/c855432/v855432068/8f13c/fg2ElDFYoaY.jpg)
 
 ### Main menu
-![](https://psv4.userapi.com/c848220/u69767709/docs/d9/f0d8ccd4df1f/ezgif_com-crop_2.gif?extra=ZUYiM8D2MJeWEUp-KOsMKhlC9lYkExdu84g6LRnrG83T5IT9Cj2DOqev0EhERjhJS4kERNyVeXZwBUNE3-opbY71a7UWlxyfnFJcT7f-UOjMABMrwiiAkNtTnjYJVwIgMFza04bFCIByD2P4z1pjzzI)
+![](https://psv4.userapi.com/c848220/u69767709/docs/d9/f0d8ccd4df1f/ezgif_com-crop_2.gif?extra=ZUYiM8D2MJeWEUp-KOsMKhlC9lYkExdu84g6LRnrG83T5IT9Cj2DOqev0EhERjhJS4kERNyVeXZwBUNE3-opbY71a7UWlxyfnFJcT7f-UOjMABMrwiiAkNtVnDYJVwIgMFza04aQX90qW2ysnlxqnGY)
 
 Date | Task | Status | Updates
 ---- | ----| --- | ----
