@@ -1,6 +1,6 @@
 # Floyd-Warshall algorithm
 
-![](https://img.shields.io/badge/version-1.1-blue.svg) ![](https://img.shields.io/badge/build-passing-brightgreen.svg) ![](https://img.shields.io/badge/contributors-3-orange.svg)
+![](https://img.shields.io/badge/version-2.2-blue.svg) ![](https://img.shields.io/badge/build-passing-brightgreen.svg) ![](https://img.shields.io/badge/contributors-3-orange.svg)
 
 ### Description
 User-friendly GUI application for visualisation of Floyd-Warshall algorithm for finding shortest paths in a weighted graph.
@@ -52,6 +52,7 @@ Date | Task | Status | Updates
 - [x] Create prototype for displaying graph
 - [x] Visualise algorithm
     - [x] Steps forward
+    - [x] Steps backwards
     - [x] Steps backwards
 - [x] Add more features
 - [x] Make it work on Linux
