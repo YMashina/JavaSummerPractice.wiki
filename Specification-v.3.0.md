@@ -47,10 +47,9 @@ Date | Task | Status | Updates
 
 ### What's new in this version?
 
-* Interface theme updated.
-* Input from file using file chooser now available!
 * Visualization tweaks
 * Graph animation
+* Bug fixes
 
 ### Development progress
 
