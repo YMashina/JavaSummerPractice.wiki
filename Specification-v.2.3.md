@@ -28,7 +28,7 @@ Amazingly simple explanation of the algorithm on [youtube](https://www.youtube.c
 
 > We bet you were not prepared for THIS
 
-![We bet you were not prepared for THIS](https://vk.com/doc69767709_510195241?hash=cd83d437b3956e1481&dl=b4e7ba0dbc77023d3e&wnd=1&module=im)
+![We bet you were not prepared for THIS](https://vk.com/doc69767709_510195249?hash=91555450fd5777dcbc&dl=60a42cb6ea50a60797&wnd=1&module=im)
 
 > Step 4: Start algorithm process
 
