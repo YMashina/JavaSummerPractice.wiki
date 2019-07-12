@@ -47,6 +47,7 @@ Date | Task | Status | Updates
 * Visualization tweaks
 * Graph animation
 * Bug fixes
+* Flying graph gone bc nobody loves him
 
 ### Development progress
 
