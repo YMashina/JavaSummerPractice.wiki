@@ -29,7 +29,7 @@ Amazingly simple explanation of the algorithm on [youtube](https://www.youtube.c
 
 > Step 4: Start algorithm process
 
-![step 4](https://pp.userapi.com/c852132/v852132917/16b276/yRefv2SMR7M.jpg)
+![step 4](https://pp.userapi.com/c851028/v851028294/1693d7/SrAZ79WxR88.jpg)
 
 ### Main menu
 ![](https://psv4.userapi.com/c848220/u69767709/docs/d9/f0d8ccd4df1f/ezgif_com-crop_2.gif?extra=ZUYiM8D2MJeWEUp-KOsMKhlC9lYkExdu84g6LRnrG83T5IT9Cj2DOqev0EhERjhJS4kERNyVeXZwBUNE3-opbY71a7UWlxyfnFJcT7f-UOjMABMrwiiAkNtVnDYJVwIgMFza04aQX90qW2ysnlxqnGY)
